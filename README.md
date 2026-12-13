@@ -75,6 +75,36 @@ Setiap kali Anda melakukan `push` ke branch `main` atau `master`, GitHub Actions
 4. Ganti placeholder di `contents/chapters/` dengan isi penelitian Anda.
 5. Ganti entri contoh di `references.bib` dengan referensi penelitian Anda.
 
+## Tools Pendukung Riset (Opsional)
+
+Selain template LaTeX ini, Anda dapat memanfaatkan dua *open-source CLI tool* terpisah berikut untuk membantu pengelolaan referensi dan riset *skripsi*. Keduanya **tidak wajib** digunakan—template tetap berjalan normal tanpa kedua *tool* ini.
+
+### 1. [`refman`](https://github.com/FarrelAD/refman) — Manajemen PDF Referensi Berbasis Lockfile
+Menjaga repository Git tetap ringan tanpa perlu menyimpan file PDF mentah di Git, sekaligus menjaga pustaka PDF lokal tetap *reproducible* antar perangkat menggunakan `references.lock.json`. Mendukung resolusi legal *Open Access* (Unpaywall, OpenAlex, Europe PMC, dan metadata OJS) serta *private mirror* opsional (folder cloud tersinkronisasi atau `rclone`).
+
+- **Instalasi cepat** (standalone binary, tanpa Python):
+  - Windows (PowerShell): `irm https://github.com/FarrelAD/refman/releases/latest/download/install.ps1 | iex`
+  - macOS / Linux: `curl -LsSf https://github.com/FarrelAD/refman/releases/latest/download/install.sh | sh`
+- **Mulai pakai** (mendeteksi `references.bib` otomatis):
+  ```bash
+  refman init
+  refman lock --resolve
+  refman status
+  ```
+
+### 2. [`refgraph`](https://github.com/FarrelAD/refgraph) — Visualisasi *Benang Merah* & Diagnostik Referensi
+Mengubah `references.bib` (serta opsional catatan bacaan / matriks sintesis) menjadi dashboard HTML interaktif *offline* untuk menelusuri *benang merah* penelitian (*Papers → Challenges/Themes → Gaps → RQs → ROs*), jaringan kemiripan paper, dan deteksi *orphan references* maupun *citekey* yang belum terselesaikan. Otomatis mewarisi konfigurasi `refman.toml` jika tersedia.
+
+- **Instalasi cepat** (standalone binary, tanpa Python):
+  - Windows (PowerShell): `irm https://github.com/FarrelAD/refgraph/releases/latest/download/install.ps1 | iex`
+  - macOS / Linux: `curl -LsSf https://github.com/FarrelAD/refgraph/releases/latest/download/install.sh | sh`
+- **Mulai pakai**:
+  ```bash
+  refgraph init
+  refgraph check
+  refgraph serve
+  ```
+
 ## Catatan
 
 Template ini menggunakan `pdflatex` dengan backend `biber` untuk sitasi (bukan `bibtex`). Pastikan editor atau IDE Anda dikonfigurasi menggunakan `biber`.
