@@ -5,6 +5,8 @@
 
 Template LaTeX terbuka untuk penyusunan **Proposal Skripsi** (Bab I–III) dan **Skripsi** (Bab I–VII) mengikuti format Jurusan Teknologi Informasi, Politeknik Negeri Malang (JTI POLINEMA).
 
+> **Catatan Penting (Disclaimer):** Repository ini **bukan template resmi** dari Jurusan Teknologi Informasi maupun Politeknik Negeri Malang. Template ini dibuat dan dikelola secara independen oleh mahasiswa untuk memudahkan penulisan dokumen dengan LaTeX. Selalu periksa dan sesuaikan kembali format, tata letak lembar pengesahan, serta aturan penulisan dengan buku panduan skripsi terbaru dari program studi/jurusan Anda.
+
 ## Fitur Utama
 
 - **Dual Build (Proposal & Skripsi)**: Satu struktur folder untuk menghasilkan `proposal.pdf` (Bab I–III) dan `skripsi.pdf` (Bab I–VII) sekaligus dari sumber bab yang sama.
