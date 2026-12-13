@@ -1,0 +1,37 @@
+% !TEX root = ../../skripsi.tex
+\newgeometry{top=3cm, bottom=3cm, left=3cm, right=3cm}
+\begin{titlepage}
+    \centering
+
+    % 1. Judul (ALL CAPS, 14pt Bold, ~1.35x line spacing)
+    {\setstretch{1.35}\large\bfseries\MakeUppercase{\thesistitle}\par}
+
+    \vspace{0.8cm}
+
+    % 2. Jenis Dokumen (PROPOSAL SKRIPSI / SKRIPSI)
+    {\singlespacing\large\bfseries\MakeUppercase{\documenttype}\par}
+
+    \vspace{\stretch{1}}
+
+    % 3. Penulis (12pt Bold, Title Case)
+    {\singlespacing\normalsize\bfseries
+        Oleh:\\[0.6cm]
+        \authorname\hspace{1cm}NIM. \authorid\par
+    }
+
+    \vspace{\stretch{1.2}}
+
+    % 4. Logo Politeknik Negeri Malang (tengah halaman, 5 cm x 5 cm)
+    \includegraphics[width=5cm]{assets/logo-polinema.png}\par
+
+    \vspace{\stretch{1.2}}
+
+    % 5. Institusi & Tahun (ALL CAPS, 14pt Bold)
+    {\singlespacing\large\bfseries
+        \MakeUppercase{PROGRAM STUDI \studyprogram}\\[0.55cm]
+        \MakeUppercase{JURUSAN \faculty}\\[0.55cm]
+        \MakeUppercase{\university}\\[0.55cm]
+        \thesisyear\par
+    }
+\end{titlepage}
+\restoregeometry

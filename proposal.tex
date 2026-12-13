@@ -1,0 +1,51 @@
+\input{contents/preamble}
+\newcommand{\documenttype}{PROPOSAL SKRIPSI}
+\input{contents/metadata}
+
+\begin{document}
+
+% Front Matter
+\pagenumbering{roman}
+\input{contents/frontmatter/cover}
+\input{contents/frontmatter/pengesahan-proposal}
+\input{contents/frontmatter/abstrak-id}
+\input{contents/frontmatter/abstrak-en}
+\input{contents/frontmatter/kata-pengantar}
+
+% Tables of Content/Tables/Figures
+\newpage
+\tableofcontents
+\addcontentsline{toc}{section}{DAFTAR ISI}
+
+\newpage
+\listoftables
+\addcontentsline{toc}{section}{DAFTAR TABEL}
+
+\newpage
+\listoffigures
+\addcontentsline{toc}{section}{DAFTAR GAMBAR}
+
+% Main Chapters (Proposal: Chapters I - III)
+\newpage
+\pagenumbering{arabic}
+\input{contents/chapters/01-pendahuluan}
+\input{contents/chapters/02-tinjauan-pustaka}
+\input{contents/chapters/03-metodologi}
+
+% References
+\newpage
+\begin{center}
+    \textbf{DAFTAR PUSTAKA}
+\end{center}
+\addcontentsline{toc}{section}{DAFTAR PUSTAKA}
+\vspace{1em}
+\printbibliography[heading=none]
+
+% Appendices
+\newpage
+\begin{center}
+    \textbf{LAMPIRAN}
+\end{center}
+\addcontentsline{toc}{section}{LAMPIRAN}
+
+\end{document}
